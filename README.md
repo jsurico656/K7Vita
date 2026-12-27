@@ -53,6 +53,7 @@ Left stick / right stick	Control stick / C-stick
 Select + Cross turns invincibility on or off. The iris of the eye in the top left corner turns green while it is on.
 
 Reporting a problem
+
 Please include:
 
 your Vita model and firmware
