@@ -55,6 +55,37 @@ Use **Killer7 Vita Prep** on Windows:
 
 The files end up in `ux0:/data/k7vita/disc1` and `ux0:/data/k7vita/disc2`.
 
+
+(Alternative) Use Dolphin to prep the game files:
+
+Dolphin works for this. The one catch is that Dolphin names a folder files where the game expects root, so it has to be renamed. The full guide is in DOLPHIN.md, ready to put on GitHub next to the README. Here are the steps:
+
+1. Extract both discs
+
+Make a folder called k7vita with two empty folders inside: disc1 and disc2.
+Add your disc images to Dolphin's game list.
+Right-click disc 1 and choose Properties, then open the Filesystem tab.
+Right-click the top entry, Disc, and choose Extract Entire Disc... Pick your disc1 folder.
+Do the same for disc 2 with your disc2 folder. Never put both discs in the same folder.
+
+2. Rename the folders
+
+In both disc1 and disc2, rename files to root. Leave sys as it is.
+Count the files in each root folder, including subfolders. Disc 1 should have 3,507 and disc 2 should have 2,817.
+
+3. Copy to the Vita
+
+In VitaShell, press START and set the SELECT button to USB or FTP. Go back and press SELECT.
+Copy the whole k7vita folder into ux0:/data/.
+If ux0:/data/k7vita already exists, merge the folders and don't delete the old one, because your saves are in there.
+
+You should end up with ux0:/data/k7vita/disc1/root, disc1/sys, disc2/root and disc2/sys.
+
+4. Play
+
+Make sure libshacccg.suprx is in ur0:/data/ and the plugins from the README are installed.
+Install the Killer7 VPK with VitaShell and start the game.
+
 ### 3. Install and play
 
 Install the VPK with VitaShell and start it from the home screen.
