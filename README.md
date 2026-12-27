@@ -58,7 +58,7 @@ The files end up in `ux0:/data/k7vita/disc1` and `ux0:/data/k7vita/disc2`.
 
 (Alternative) Use Dolphin to prep the game files:
 
-Dolphin works for this. The one catch is that Dolphin names a folder files where the game expects root, so it has to be renamed. The full guide is in DOLPHIN.md, ready to put on GitHub next to the README. Here are the steps:
+Dolphin works for this. The one catch is that Dolphin names a folder files where the game expects root, so it has to be renamed. Here are the steps:
 
 1. Extract both discs
 
