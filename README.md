@@ -1,6 +1,6 @@
 # K7Vita
 
-An unofficial, fan-made port of the GameCube version of Killer7 to the PlayStation Vita. It is a static recompilation: the game's PowerPC code is translated to C on your own computer and runs natively on the Vita. It is not an emulator.
+An unofficial, fan-made port of the GameCube version of Killer7 to the PlayStation Vita. It is a static recompilation: the game's PowerPC code is translated to C and runs natively on the Vita. It is not an emulator.
 
 > **This repository contains no game data files.** You need your own copies/ISOs of both US GameCube discs. The Killer7 Vita Prep EXE extracts all the files from them and can send them to your Vita over FTP or USB.
 
